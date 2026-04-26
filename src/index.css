@@ -1,0 +1,41 @@
+:root {
+  --bg0: #0b0d12;
+  --bg1: #0f1420;
+  --panel: rgba(255, 255, 255, 0.06);
+  --panel2: rgba(255, 255, 255, 0.09);
+  --border: rgba(255, 255, 255, 0.10);
+  --text: rgba(255, 255, 255, 0.82);
+  --muted: rgba(255, 255, 255, 0.58);
+  --strong: rgba(255, 255, 255, 0.92);
+  --accent: #7c5cff;
+  --good: #22c55e;
+  --bad: #ef4444;
+
+  --sans: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+  --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace;
+
+  color-scheme: dark;
+  font: 15px/1.45 var(--sans);
+  letter-spacing: 0.2px;
+  color: var(--text);
+  background: radial-gradient(1200px 600px at 20% 10%, rgba(124, 92, 255, 0.22), transparent 55%),
+    radial-gradient(900px 500px at 80% 30%, rgba(34, 197, 94, 0.12), transparent 55%),
+    linear-gradient(180deg, var(--bg0), var(--bg1));
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-height: 100svh;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+button,
+textarea {
+  font: inherit;
+}
